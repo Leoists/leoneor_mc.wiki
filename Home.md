@@ -4,7 +4,7 @@ Welcome to the leoneor_mc wiki!
 
 [[Legends]]: explanations and backstories
 
-[Info]()
+[Info](https://github.com/Leoists/leoneor_mc/blob/master/plugins/Essentials/info.txt): All the official Leoneor-specific tips and hints available in game (at spawn).
 
 [[Player-contributed tips and hints|info]]
 
