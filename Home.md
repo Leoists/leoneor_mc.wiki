@@ -4,11 +4,13 @@ Welcome to the leoneor_mc wiki!
 
 [[Legends]]: explanations and backstories
 
-[[info]]: tips and hints
+[Info]()
 
-[[ideas for mods]]
+[[Player-contributed tips and hints|info]]
 
-[[other]] ideas
+[[Ideas for mods]]
 
-[[ideas for books]]
+[[Ideas for books]]
+
+[[Other]] ideas
 
