@@ -9,3 +9,5 @@ legend says there is an island with a volcano on it there was a giant but it was
 
 ## nether
  fear the nether that is true cobble iceways there is too if you find the central point you will be grateful that is true near a fortress it has ended a very horrible fortress
+
+## available slot
