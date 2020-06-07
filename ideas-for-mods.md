@@ -14,6 +14,8 @@
 
 * tree bark
 
+* keycard
+
 ## recepies
 
 * poltergeist detector
