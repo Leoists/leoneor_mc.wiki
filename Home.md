@@ -1,6 +1,6 @@
 Welcome to the leoneor_mc wiki!
 
-[[rules]]
+[Rules](https://github.com/Leoists/leoneor_mc/blob/master/plugins/Essentials/rules.txt)
 
 [[Legends]]: explanations and backstories
 
