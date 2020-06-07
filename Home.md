@@ -10,3 +10,5 @@ Welcome to the leoneor_mc wiki!
 
 [[other]] ideas
 
+[[ideas for books]]
+
