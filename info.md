@@ -1,0 +1,1 @@
+don't use a crafting table to make diamond armor use a smithing table
